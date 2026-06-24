@@ -1,0 +1,87 @@
+{
+  "telegram": {
+    "bot_token": "",
+    "admin_ids": []
+  },
+  "playerok_jwt_token": "",
+  "playerok_cookies": "",
+  "playerok": {
+    "login": "",
+    "password": ""
+  },
+  "vexboost": {
+    "api_key": "",
+    "api_url": "https://vexboost.ru/api/v2"
+  },
+  "накрутка": {},
+  "settings": {
+    "check_interval": 5,
+    "orders_poll_interval": 5,
+    "status_check_interval": 30,
+    "auto_confirm_links": true,
+    "enable_chat_viewing": false,
+    "auto_relist_boost": false,
+    "auto_relist_goods": true,
+    "auto_confirm_goods": true,
+    "relist_priority": "free",
+    "relist_ask_before": false,
+    "auto_restore_items": {
+      "sold": true,
+      "expired": false,
+      "all": true,
+      "included": [],
+      "excluded": []
+    },
+    "auto_bump_items": {
+      "enabled": false,
+      "interval": 3600,
+      "all": true,
+      "included": [],
+      "excluded": [],
+      "last_time": ""
+    },
+    "auto_complete_deals": {
+      "enabled": false,
+      "all": true,
+      "included": [],
+      "excluded": []
+    },
+    "auto_deliveries": [],
+    "playerok_proxy": "",
+    "playerok_proxies": [],
+    "telegram_proxy": "",
+    "connection_mode": "vpn",
+    "playerok_user_agent": "",
+    "auto_review_thanks": true,
+    "refill_reminder_enabled": true,
+    "refill_reminder_days": 7,
+    "refill_reminder_max": 2
+  },
+  "profit": {
+    "sale_fee_percent": 20,
+    "sale_fee_by_category": {
+      "telegram": 20,
+      "tiktok": 20,
+      "default": 20
+    },
+    "use_playerok_api_fees": false,
+    "withdrawal_fee_percent": 6,
+    "withdrawal_min_amount": 500,
+    "premium_fee_default": 25,
+    "premium_reference_price": 120,
+    "premium_fee_by_price": [
+      {"item_price": 120, "premium_fee": 25},
+      {"item_price": 75, "premium_fee": 16}
+    ],
+    "premium_always": true,
+    "usd_to_rub": 100
+  },
+  "messages": {
+    "welcome": {"mode": "preset", "preset": 1, "custom": ""},
+    "accepted": {"mode": "preset", "preset": 1, "custom": ""},
+    "completed": {"mode": "preset", "preset": 1, "custom": ""},
+    "goods": {"mode": "preset", "preset": 1, "custom": ""},
+    "review_thanks": {"mode": "preset", "preset": 1, "custom": ""},
+    "refill_reminder": {"mode": "preset", "preset": 1, "custom": ""}
+  }
+}

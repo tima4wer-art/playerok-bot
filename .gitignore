@@ -1,0 +1,19 @@
+# Секреты — НЕ коммитить
+.env
+config.json
+config1.json
+data/
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальная разработка / мусор
+_tmp_pkg/
+_ref_playerok_universal/
+browser_debug/
+.agents/
+orders.db

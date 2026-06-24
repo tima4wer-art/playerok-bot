@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+config.json
+config1.json
+data/
+*.db
+.git/
+_ref_playerok_universal/
+browser_debug/
+_tmp_pkg/
+.agents/
+_test_*.py
+# Windows-скрипты нужны локально; в Docker не копируются
